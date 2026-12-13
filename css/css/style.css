@@ -1,0 +1,205 @@
+
+/* Pengaturan Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8f5;
+    color: #26352b;
+    line-height: 1.6;
+}
+
+/* Navbar */
+header {
+    background: #234b35;
+    padding: 20px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 26px;
+}
+
+.logo span {
+    color: #a7e3b5;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav ul a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul a:hover {
+    color: #a7e3b5;
+}
+
+/* Beranda */
+.beranda {
+    padding: 80px 8%;
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.beranda-text {
+    max-width: 550px;
+}
+
+.sapaan {
+    color: #398653;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.beranda h1 {
+    font-size: 42px;
+    margin: 15px 0;
+}
+
+.beranda h1 span {
+    color: #398653;
+}
+
+.beranda h3 {
+    margin-bottom: 15px;
+}
+
+.beranda-text > p:not(.sapaan) {
+    color: #68776c;
+    margin-bottom: 25px;
+}
+
+.beranda img {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 5px solid #398653;
+}
+
+/* Tombol */
+.tombol {
+    display: inline-block;
+    padding: 10px 22px;
+    background: #398653;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.tombol:hover {
+    background: #234b35;
+}
+
+/* Semua Section */
+section:not(.beranda) {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    color: #234b35;
+}
+
+/* Profil */
+.profil {
+    background: white;
+}
+
+.profil p,
+.keahlian p,
+.kontak p {
+    max-width: 650px;
+    margin: auto;
+    color: #68776c;
+}
+
+/* Keahlian */
+.keahlian {
+    background: #e9f1e9;
+}
+
+/* Kontak */
+.kontak {
+    background: white;
+}
+
+.kontak p {
+    margin-bottom: 20px;
+}
+
+.kontak-link {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.kontak-link a {
+    background: #398653;
+    color: white;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 5px;
+}
+
+.kontak-link a:hover {
+    background: #234b35;
+}
+
+/* Footer */
+footer {
+    background: #234b35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .beranda {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .beranda h1 {
+        font-size: 32px;
+    }
+
+    section:not(.beranda) {
+        padding: 50px 5%;
+    }
+
+}
